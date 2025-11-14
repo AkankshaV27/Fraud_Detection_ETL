@@ -1,0 +1,62 @@
+# # Core Spark dependencies
+# pyspark==3.5.0
+
+# # Kafka integration
+# kafka-python==2.0.2
+
+# # Data processing
+# pandas==2.0.3
+# numpy==1.26.4
+
+# # Serialization and data formats
+# pyarrow==14.0.1
+
+# # Optional: Delta Lake for enhanced data management
+# delta-spark==3.0.0
+
+# # Optional: Jupyter for interactive development
+# jupyter==1.0.0
+# notebook==7.0.6
+
+# # Logging and monitoring
+# py4j==0.10.9.7
+
+# # Testing
+# pytest==7.4.3
+# pytest-mock==3.12.0
+
+# # Development utilities
+# ipython==8.17.2
+# kafka-python==2.0.2
+# Core Spark dependencies
+pyspark>=3.5.0
+
+# Kafka integration
+# Note: kafka-python==2.0.2 is likely fine, but pinned to latest for robustness
+kafka-python>=2.0.2
+
+# Data processing (CRITICAL: Must be newest versions for Python 3.13 support)
+pandas>=2.2.0
+numpy>=1.27.0
+
+# Serialization and data formats (CRITICAL: Must be newest version for Python 3.13 support)
+pyarrow>=15.0.0
+
+# Optional: Delta Lake for enhanced data management
+# Note: Pinning to latest major version for 3.13 compatibility
+delta-spark>=3.1.0
+
+# Optional: Jupyter for interactive development
+jupyter>=1.0.0
+notebook>=7.0.6
+
+# Logging and monitoring
+# Note: py4j is a dependency of pyspark, often handled by pip automatically.
+py4j>=0.10.9.7
+
+# Testing
+pytest>=8.0.0
+pytest-mock>=3.12.0
+
+# Development utilities
+ipython>=8.20.0
